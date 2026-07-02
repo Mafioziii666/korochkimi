@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КОРОЧКИ.ЕСТЬ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><a href="index.html">КОРОЧКИ.<span>ЕСТЬ</span></a></div>
+        <nav class="nav">
+            <a href="index.html" class="active">Главная</a>
+            <a href="login.html">Вход</a>
+            <a href="register.html">Регистрация</a>
+        </nav>
+    </header>
+
+    <div class="container" style="margin-top:20px; max-width:900px;">
+        <h1 style="text-align:center; margin-bottom:8px;">Портал дополнительного образования</h1>
+        <p style="text-align:center; color:#666; margin-bottom:20px;">Записывайтесь на курсы и получайте новые знания</p>
+
+        <div class="slider-wrapper">
+            <div class="slider-container">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slider-slide" style="background-image: url('images/slide1.jpg');">
+                        <div class="slide-content">
+                            <h2>Современные курсы</h2>
+                            <p>Получите востребованную профессию онлайн</p>
+                        </div>
+                    </div>
+                    <div class="slider-slide" style="background-image: url('images/slide2.jpg');">
+                        <div class="slide-content">
+                            <h2>Гибкий график</h2>
+                            <p>Учитесь в любое время, совмещайте с работой</p>
+                        </div>
+                    </div>
+                    <div class="slider-slide" style="background-image: url('images/slide3.jpg');">
+                        <div class="slide-content">
+                            <h2>Сертификат по окончании</h2>
+                            <p>Подтвердите свои знания официальным документом</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn slider-btn-prev" id="sliderPrev">‹</button>
+                <button class="slider-btn slider-btn-next" id="sliderNext">›</button>
+            </div>
+
+            <div class="slider-dots">
+                <button class="slider-dot active" data-index="0"></button>
+                <button class="slider-dot" data-index="1"></button>
+                <button class="slider-dot" data-index="2"></button>
+            </div>
+        </div>
+
+        <div class="button-group" style="justify-content:center; margin-top:25px;">
+            <a href="login.html" class="btn btn-primary" style="min-width:140px;">Войти</a>
+            <a href="register.html" class="btn btn-secondary" style="min-width:140px;">Регистрация</a>
+        </div>
+    </div>
+
+    <div id="toast"></div>
+    <script src="app.js"></script>
+</body>
+</html>

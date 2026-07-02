@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - КОРОЧКИ.ЕСТЬ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><a href="index.html">КОРОЧКИ.<span>ЕСТЬ</span></a></div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="login.html" class="active">Вход</a>
+            <a href="register.html">Регистрация</a>
+        </nav>
+    </header>
+
+    <div class="container" style="margin-top:20px; max-width:500px;">
+        <h1>Вход в систему</h1>
+        <p style="margin-bottom:15px;">Войдите, чтобы управлять заявками.</p>
+
+        
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="login">Логин</label>
+                <input type="text" id="login" placeholder="Введите логин" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Пароль</label>
+                <input type="password" id="password" placeholder="Введите пароль" required>
+            </div>
+            <div id="errorMessage" class="error"></div>
+            <button type="submit" class="btn btn-primary btn-block">Войти</button>
+        </form>
+        <p class="link-text" style="margin-top:15px; text-align:center;">
+            Нет аккаунта? <a href="register.html">Регистрация</a>
+        </p>
+    </div>
+
+    <div id="toast"></div>
+    <script src="app.js"></script>
+</body>
+</html>

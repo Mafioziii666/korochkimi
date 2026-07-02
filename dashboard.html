@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заявки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo"><a href="index.html">КОРОЧКИ.<span>ЕСТЬ</span></a></div>
+        <nav class="nav">
+            <a href="dashboard.html" class="active">Мои заявки</a>
+            <a href="create-request.html">Новая заявка</a>
+            <a href="index.html" id="logoutBtnNav">Выйти</a>
+        </nav>
+    </header>
+
+    <div class="container container-wide" style="margin-top:20px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1px solid #eee; padding-bottom:10px; margin-bottom:15px;">
+            <h1 style="margin:0;">Мои заявки</h1>
+            <span style="font-weight:bold; color:#1a3c5e;" id="userDisplay"></span>
+        </div>
+
+        <div id="requestsList"></div>
+
+        <div class="review-section">
+            <h2>Отзывы</h2>
+            <form id="reviewForm">
+                <div class="form-group">
+                    <textarea id="reviewText" rows="2" placeholder="Ваш отзыв о качестве обучения..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-sm">Отправить</button>
+            </form>
+            <div id="reviewList" class="review-list"></div>
+        </div>
+    </div>
+
+    <div id="toast"></div>
+    <script src="app.js"></script>
+</body>
+</html>
